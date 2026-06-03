@@ -1,0 +1,287 @@
+/* external CSS */
+    #welcomeBanner {
+    background-color: lightcyan;
+    color: white;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 8px;
+  }
+  .highlight {
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+    padding: 5px;
+  }
+table {
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid gray;
+}
+.event-img {
+  border: 3px solid blue;
+  border-radius: 8px;
+}
+form {
+  background-color: #f0f0f0;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 500px;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+button[type="submit"] {
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#confirmMsg {
+  color: green;
+  font-weight: bold;
+  font-size: 16px;
+}
+#clearBtn {
+  background-color:lightslategray;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+#location {
+  background-color: #e8f5e9;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  max-width: 500px;
+}
+#locateBtn {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+#locationResult {
+  margin-top: 10px;
+  font-weight: bold;
+}
+.cta-button {
+  background-color: #007BFF;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+/* selectors task3-CSS3 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h2 {
+  color: #333333;
+  margin-bottom: 15px;
+  margin-top: 20px;
+}
+#mainHeader {
+  background-color: #007BFF;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+.eventCard {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin: 10px;
+  width: 200px;
+  display: inline-block;
+}
+h3, p {
+  color: #555555;
+  line-height: 1.6;
+}
+#mainHeader {
+  background-color: #9bea2c;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+/* task4-CSS3 background coloring */
+nav {
+  background-color: #2c3e50;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 16px;
+}
+body {
+  background-color: #f5f5f5;
+  background-image: url('https://picsum.photos/id/10/1920/1080');
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+#events {
+  background: linear-gradient(to right, #007BFF, #00c6ff);
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+  margin: 20px;
+}
+/* task5-css google font link */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+h1 {
+  font-size: 36px;
+  font-weight: 700;
+  font-style: normal;
+}
+h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+.eventCard p {
+  font-size: 14px;
+  text-align: center;
+  text-transform: capitalize;
+  letter-spacing: 1px;
+  line-height: 1.8;
+}
+/* task-6 link and list styling */
+nav a:link {
+  color: white;
+}
+nav a:visited {
+  color: #cccccc;
+}
+nav a:hover {
+  color: #FFD700;
+  text-decoration: underline;
+}
+nav a:active {
+  color: #ff6600;
+}
+nav ul {
+  list-style-type: none;
+  list-style-position: inside;
+  padding: 0;
+  margin: 0;
+}
+nav ul li {
+  display: inline;
+  padding: 0 15px;
+  margin: 0 5px;
+}
+/* task7- table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background-color: white;
+}
+th {
+  background-color: #007BFF;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+tr:hover {
+  background-color: #ddeeff;
+}
+/* task8 box model */
+.eventCard {
+  border: 2px solid #007BFF;
+  padding: 20px;
+  margin: 15px;
+  outline: none;
+}
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 3px solid #007BFF;
+}
+.hidden-visibility {
+  visibility: hidden; 
+}
+.hidden-display {
+  display: none; 
+}
+/* task 9-multi line text */
+.news-columns {
+  column-count: 2;
+  column-gap: 30px;
+  column-rule: 1px solid gray;
+  padding: 20px;
+  background-color: white;
+  border-radius: 8px;
+}
+/* task10 */
+@media screen and (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  nav a {
+    margin: 8px 0;
+    font-size: 14px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  .eventCard {
+    width: 90%;
+    display: block;
+    margin: 10px auto;
+  }
+  .event-img {
+    width: 100px;
+    height: 70px;
+  }
+  .news-columns {
+    column-count: 1;
+  }
+  #mainHeader {
+    padding: 15px;
+    font-size: 18px;
+  }
+  form {
+    width: 95vw;
+  }
+}

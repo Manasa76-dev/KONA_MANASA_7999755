@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Local Community Event Portal</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js"></script>
+    <!-- internal CSS -->
+    <style>
+    body {
+    background-color: #f5f5f5;
+    }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="mainHeader">
+  <h1 style="color:white;">Local Community Event Portal</h1>
+  <p>Your gateway to local events!</p>
+</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+    <a href="help.html" target="_blank">Help</a>
+  </nav>
+
+  <main>
+    <section id="home">
+      <h1 style="color: darkmagenta;">Welcome to Community Event Portal</h1>
+      <p>Discover local events near you!</p>
+      <div id="welcomeBanner">
+        <p style="color: lightseagreen;">Welcome back, User!<span style="color: red; font-weight: bold;"> Special Offer Today!</span></p>
+        <p class="highlight">Don't miss our upcoming events this weekend!</p><br>
+        <button class="cta-button">Explore Events</button>
+      </div>
+    </section>
+
+    <section id="events">
+      <h2>Upcoming Events</h2>
+      <p>Check out our upcoming community events!</p>
+      <div class="eventCard">
+        <h3>Tech Meet</h3>
+        <p>June 10, 2025</p>
+        <p>New York</p>
+      </div>
+      <div class="eventCard">
+        <h3>Music Festival</h3>
+        <p>July 1, 2025</p>
+        <p>Los Angeles</p>
+      </div>
+      <div class="eventCard">
+        <h3>Food Fair</h3>
+        <p>August 5, 2025</p>
+        <p>Chicago</p>
+      </div>
+      <h3>Past Event Gallery</h3>
+      <table>
+        <tr>
+          <td>
+            <img src="https://picsum.photos/id/1/150/100" alt="Tech Meet Event" title="Tech Meet 2025" class="event-img" id="firstImage">
+          </td>
+          <td>
+            <img src="https://picsum.photos/id/20/150/100" alt="Music Festival" title="Music Fest 2025" class="event-img" id="secondImage">
+          </td>
+          <td>
+            <img src="https://picsum.photos/id/42/150/100" alt="Food Fair" title="Food Fair 2025" class="event-img" id="thirdImage">
+          </td>
+        </tr>
+        <tr>
+          <td>Tech Meet 2025</td>
+          <td>Music Festival 2025</td>
+          <td>Food Fair 2025</td>
+        </tr>
+      </table>
+    </section>
+    <section id="promo">
+      <h2>Event Promo Video</h2>
+      <p>Watch a short promo of our upcoming events!</p>
+      <video id="promoVideo" width="400" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video><br>
+      <p id="videoMsg" style="color: green; font-weight: bold;"></p>
+    </section>
+    <!-- task9-css3 multicolumn text -->
+    <section id="bulletin">
+      <h2>Community Bulletin</h2>
+      <div class="news-columns">
+        <p>The city council has announced a new series of community events for the upcoming season. Residents are encouraged to participate in activities ranging from tech meetups to cultural festivals.</p>
+        <p>Local volunteers are needed for the annual food fair scheduled in August. Sign up at the community center or register online through this portal before July 15th.</p>
+        <p>The music festival committee has confirmed three headline performers for this year's event. Tickets are available at discounted rates for senior citizens and students.</p>
+        <p>New sports facilities have been inaugurated near the central park. The facilities include a basketball court, tennis court and a jogging track open to all residents free of charge.</p>
+      </div>
+    </section>
+    <section id="location">
+      <h2>Find Nearby Events</h2>
+      <p>Allow location access to find events near you!</p>
+      <button type="button" id="locateBtn">📍 Find Nearby Events</button>
+      <br><br>
+      <div id="locationResult">
+        <p id="locationMsg"></p>
+        <p id="locationCoords"></p>
+        <p id="locationError" style="color: red;"></p>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Event Registration</h2>
+      <form id="regForm">
+        <label>Full Name:</label><br>
+        <input type="text" id="userName" placeholder="Enter your name" required autofocus><br><br>
+        <label>Phone Number:</label><br>
+        <input type="text" id="phoneNumber" placeholder="Enter 10-digit phone number"><br><small id="phoneError" style="color:red;"></small><br>
+        <label>Email:</label><br>
+        <input type="email" id="userEmail" placeholder="Enter your email" required><br><br>
+        <label>Preferred Date:</label><br>
+        <input type="date" id="userDate" required><br><br>
+        <label>Select Event:</label><br>
+        <select id="eventType" required>
+          <option value="">-- Choose an Event --</option>
+          <option value="Tech Meet">Tech Meet</option>
+          <option value="Music Festival">Music Festival</option>
+          <option value="Food Fair">Food Fair</option>
+        </select><br><br>
+        <label>Message:</label><br>
+        <textarea id="userMessage" placeholder="Write your message here..." rows="4" cols="40"></textarea><br><br>
+        <small>Characters typed: <span id="charCount">0</span></small><br><br>
+        <button type="submit">Register Now</button><br><br>
+        <button type="button" id="clearBtn">🗑️ Clear Preferences</button>
+        <output id="confirmMsg"></output>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <h2 style="color: whitesmoke;">Contact Us :</h2>
+    <p style="color: whitesmoke;">Copyright 2026 Community Event Portal</p>
+    <p style="color: whitesmoke;">Email: events@community.gov.in</p>
+  </footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
